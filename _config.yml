@@ -1,0 +1,48 @@
+title: Snap Inventory System
+description: Documentation for Snap Inventory System, a replicated, server-authoritative inventory and equipment plugin for Unreal Engine 5.8.
+brand_sub: by Snap Plugins
+brand_sub_url: /
+docs_nav: true
+search: true
+url: https://snap-plugins.github.io
+plugins:
+  - jekyll-sitemap
+preview:
+  image: /Docs/images/quickstart-a-step-4-drag-to-equip.png
+  width: 1280
+  height: 722
+  alt: The equipment and inventory windows of Snap Inventory System, with armor being dragged onto the character
+defaults:
+  - scope:
+      path: README.md
+    values:
+      description: "The full manual of Snap Inventory System on one page: requirements, install, most systems, known limitations and the packaging checklist."
+  - scope:
+      path: Docs/QUICKSTART.md
+    values:
+      description: "Put a working inventory into your own Unreal Engine project with no C++, or open the demo map and press Play."
+  - scope:
+      path: Docs/README.md
+    values:
+      description: "Every documentation page of Snap Inventory System, by task and by topic."
+nav:
+  - title: Overview
+    url: /
+  - title: Quickstart
+    url: /Docs/QUICKSTART.html
+  - title: Reference
+    url: /Docs/
+  - title: Changelog
+    url: /CHANGELOG.html
+  - title: Support
+    url: /support/
+    root: true
+  - title: Fab
+    url: https://fab.com/s/6a1dbb169a06
+    external: true
+  - title: Discord
+    url: https://discord.gg/X2BRFn9Bph
+    external: true
+  - title: YouTube
+    url: https://www.youtube.com/@SnapPlugins
+    external: true
